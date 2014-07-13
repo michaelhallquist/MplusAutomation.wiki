@@ -16,6 +16,7 @@
 
 3. van de Schoot, R., Verhoeven, M., & Hoijtink, H. (2013). Bayesian evaluation of informative hypotheses in SEM using M plus: A black bear story. European Journal of Developmental Psychology, 10(1), 81-98.  DOI: [10.1080/17405629.2012.732719](http://dx.doi.org/10.1080/17405629.2012.732719)
 
+4. Wang, Z. (2013). Examining big-fish-little-pond-effects across 49 countries: a multilevel latent variable modelling approach. Educational Psychology, (ahead-of-print), 1-24.  DOI: [10.1080/01443410.2013.827155](http://dx.doi.org/10.1080/01443410.2013.827155)
 
 ## 2014
 
@@ -37,7 +38,4 @@
 
 9. Zerwas, S., Holle, A. V., Watson, H., Gottfredson, N., & Bulik, C. M. (2014). Childhood anxiety trajectories and adolescent disordered eating: Findings from the NICHD study of early child care and youth development. International Journal of Eating Disorders. DOI: [10.1002/eat.22318](http://dx.doi.org/10.1002/eat.22318)
 
-## Maybe Cite (Cannot access full text)
-Wang, Z. (2013). Examining big-fish-little-pond-effects across 49 countries: a multilevel latent variable modelling approach. Educational Psychology, (ahead-of-print), 1-24.
-
-Foldnes, N., & Hagtvet, K. A. (2014). The choice of product indicators in latent variable interaction models: Post hoc analyses.
+10. Foldnes, N., Hagtvet, K. A. (2014). The choice of product indicators in latent variable interaction models: Post hoc analyses.
