@@ -38,8 +38,10 @@
 
 9. Koch, T., Schultze, M., Eid, M., & Geiser, C. (2014). A longitudinal multilevel CFA-MTMM model for interchangeable and structurally different methods. Frontiers in psychology, 5. doi: [10.3389/fpsyg.2014.00311](http://dx.doi.org/10.3389/fpsyg.2014.00311)
 
-10. Toman, A. (2014). Robust confirmatory factor analysis based on the forward search algorithm. Statistical Papers, 55(1), 233-252. DOI: [10.1007/s00362-013-0525-y](http://dx.doi.org/10.1007/s00362-013-0525-y)
+10. Morgan, Grant B. "Mixed Mode Latent Class Analysis: An Examination of Fit Index Performance for Classification." Structural Equation Modeling. ahead-of-print (2014): 1-11.
 
-11. Zerwas, S., Holle, A. V., Watson, H., Gottfredson, N., & Bulik, C. M. (2014). Childhood anxiety trajectories and adolescent disordered eating: Findings from the NICHD study of early child care and youth development. International Journal of Eating Disorders. DOI: [10.1002/eat.22318](http://dx.doi.org/10.1002/eat.22318)
+11. Toman, A. (2014). Robust confirmatory factor analysis based on the forward search algorithm. Statistical Papers, 55(1), 233-252. DOI: [10.1007/s00362-013-0525-y](http://dx.doi.org/10.1007/s00362-013-0525-y)
 
-12. Foldnes, N., Hagtvet, K. A. (2014). The choice of product indicators in latent variable interaction models: Post hoc analyses. . doi: [10.1037/a0035728](http://dx.doi.org/10.1037/a0035728)
+12. Zerwas, S., Holle, A. V., Watson, H., Gottfredson, N., & Bulik, C. M. (2014). Childhood anxiety trajectories and adolescent disordered eating: Findings from the NICHD study of early child care and youth development. International Journal of Eating Disorders. DOI: [10.1002/eat.22318](http://dx.doi.org/10.1002/eat.22318)
+
+13. Foldnes, N., Hagtvet, K. A. (2014). The choice of product indicators in latent variable interaction models: Post hoc analyses. . doi: [10.1037/a0035728](http://dx.doi.org/10.1037/a0035728)
