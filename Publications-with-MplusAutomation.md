@@ -20,9 +20,9 @@
 
 ## 2014
 
-1. BEI, B. (2014). [Sleep, mood, and cognitive vulnerability in adolescents: a naturalistic study over restricted and extended sleep opportunities.](https://minerva-access.unimelb.edu.au/bitstream/handle/11343/39912/313386_THESIS%20FINAL.pdf?sequence=1)
+1. Bei, B. (2014). [Sleep, mood, and cognitive vulnerability in adolescents: a naturalistic study over restricted and extended sleep opportunities.](https://minerva-access.unimelb.edu.au/bitstream/handle/11343/39912/313386_THESIS%20FINAL.pdf?sequence=1)
 
-2. Brown, L. A., Wiley, J. F., Wolitzky‐Taylor, K., Roy‐Byrne, P., Sherbourne, C., Stein, M. B., ... & Craske, M. G. (2014). CHANGES IN SELF‐EFFICACY AND OUTCOME EXPECTANCY AS PREDICTORS OF ANXIETY OUTCOMES FROM THE CALM STUDY. Depression and Anxiety.  DOI: [10.1002/da.22256](http://dx.doi.org/10.1002/da.22256)
+2. Brown, L. A., Wiley, J. F., Wolitzky‐Taylor, K., Roy‐Byrne, P., Sherbourne, C., Stein, M. B., ... & Craske, M. G. (2014). Changes in self-efficacy and outcome expectancy as predictors of anxiety outcomes from the CALM study. Depression and Anxiety.  DOI: [10.1002/da.22256](http://dx.doi.org/10.1002/da.22256)
 
 3. Bryant, C., Bei, B., Gilson, K. M., Komiti, A., Jackson, H., & Judd, F. (2014). Antecedents of Attitudes to Aging: A Study of the Roles of Personality and Well-being. The Gerontologist, doi:[10.1093/geront/gnu041](http://dx.doi.org/10.1093/geront/gnu041)
 
@@ -32,16 +32,21 @@
 
 6. Feng, G. C. (2014). Estimating intercoder reliability: a structural equation modeling approach. Quality & Quantity, 1-15. DOI: [10.1007/s11135-014-0034-7](http://dx.doi.org/10.1007/s11135-014-0034-7)
 
-7. Guenole N., & Brown, A. (2014). The Consequences of Ignoring Measurement Invariance for Path Coefficients in Structural Equation Models. Front. Psychol. 5:980. doi: [10.3389/fpsyg.2014.00980](http://dx.doi.org/10.3389/fpsyg.2014.00980)
+7. Foldnes, N., Hagtvet, K. A. (2014). The choice of product indicators in latent variable interaction models: Post hoc analyses. Psychological Methods, 19(3), 444-457. doi: [10.1037/a0035728](http://dx.doi.org/10.1037/a0035728)
 
-8. Johnson, A. R., van de Schoot, R., Delmar, F., & Crano, W. D. (2014). Social Influence Interpretation of Interpersonal Processes and Team Performance Over Time Using Bayesian Model Selection. Journal of Management. doi: [10.1177/0149206314539351 ](http://dx.doi.org/10.1177/0149206314539351)
+8. Guenole N., & Brown, A. (2014). The Consequences of Ignoring Measurement Invariance for Path Coefficients in Structural Equation Models. Front. Psychol. 5:980. doi: [10.3389/fpsyg.2014.00980](http://dx.doi.org/10.3389/fpsyg.2014.00980)
 
-9. Koch, T., Schultze, M., Eid, M., & Geiser, C. (2014). A longitudinal multilevel CFA-MTMM model for interchangeable and structurally different methods. Frontiers in psychology, 5. doi: [10.3389/fpsyg.2014.00311](http://dx.doi.org/10.3389/fpsyg.2014.00311)
+9. Johnson, A. R., van de Schoot, R., Delmar, F., & Crano, W. D. (2014). Social Influence Interpretation of Interpersonal Processes and Team Performance Over Time Using Bayesian Model Selection. Journal of Management. doi: [10.1177/0149206314539351 ](http://dx.doi.org/10.1177/0149206314539351)
 
-10. Morgan, Grant B. "Mixed Mode Latent Class Analysis: An Examination of Fit Index Performance for Classification." Structural Equation Modeling. ahead-of-print (2014): 1-11.
+10. Koch, T., Schultze, M., Eid, M., & Geiser, C. (2014). A longitudinal multilevel CFA-MTMM model for interchangeable and structurally different methods. Frontiers in Psychology, 5. doi: [10.3389/fpsyg.2014.00311](http://dx.doi.org/10.3389/fpsyg.2014.00311)
 
-11. Toman, A. (2014). Robust confirmatory factor analysis based on the forward search algorithm. Statistical Papers, 55(1), 233-252. DOI: [10.1007/s00362-013-0525-y](http://dx.doi.org/10.1007/s00362-013-0525-y)
+11. Morgan, Grant B. Mixed Mode Latent Class Analysis: An Examination of Fit Index Performance for Classification. Structural Equation Modeling. ahead-of-print (2014): 1-11.
 
-12. Zerwas, S., Holle, A. V., Watson, H., Gottfredson, N., & Bulik, C. M. (2014). Childhood anxiety trajectories and adolescent disordered eating: Findings from the NICHD study of early child care and youth development. International Journal of Eating Disorders. DOI: [10.1002/eat.22318](http://dx.doi.org/10.1002/eat.22318)
+12. Schweig, J. (2014). Multilevel Factor Analysis by Model Segregation New Applications for Robust Test Statistics. Journal of Educational and Behavioral Statistics, 39(5), 394-422. DOI: [10.3102/1076998614544784](http://dx.doi.org/10.3102/1076998614544784)
 
-13. Foldnes, N., Hagtvet, K. A. (2014). The choice of product indicators in latent variable interaction models: Post hoc analyses. . doi: [10.1037/a0035728](http://dx.doi.org/10.1037/a0035728)
+13. Thoemmes, F., & Rose, N. (2014). A Cautious Note on Auxiliary Variables That Can Increase Bias in Missing Data Problems. Multivariate Behavioral Research, 49(5), 443-459. DOI: [10.1080/00273171.2014.931799](http://dx.doi.org/10.1080/00273171.2014.931799)
+
+14. Toman, A. (2014). Robust confirmatory factor analysis based on the forward search algorithm. Statistical Papers, 55(1), 233-252. DOI: [10.1007/s00362-013-0525-y](http://dx.doi.org/10.1007/s00362-013-0525-y)
+
+15. Zerwas, S., Holle, A. V., Watson, H., Gottfredson, N., & Bulik, C. M. (2014). Childhood anxiety trajectories and adolescent disordered eating: Findings from the NICHD study of early child care and youth development. International Journal of Eating Disorders. DOI: [10.1002/eat.22318](http://dx.doi.org/10.1002/eat.22318)
+
