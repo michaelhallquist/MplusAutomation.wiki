@@ -50,3 +50,8 @@
 
 15. Zerwas, S., Holle, A. V., Watson, H., Gottfredson, N., & Bulik, C. M. (2014). Childhood anxiety trajectories and adolescent disordered eating: Findings from the NICHD study of early child care and youth development. International Journal of Eating Disorders. DOI: [10.1002/eat.22318](http://dx.doi.org/10.1002/eat.22318)
 
+## 2015
+
+1. Bei, B., Wiley, J. F., Allen, N. B., & Trinder, J. (2015). A cognitive vulnerability model of sleep and mood in adolescents under restricted and extended sleep opportunities. Sleep, 38(3), 453-461. DOI: [10.5665/sleep.45081](http://dx.doi.org/10.5665/sleep.45081)
+
+2. Bei, B., Ong, J., Rajaratnam, S. M. W., & Manber, R. (2015) Chronotype and improved sleep quality independently predict depressive symptom reduction after group cognitive behavioral therapy for insomnia.  Journal of Clinical Sleep Medicine. [ahead-of-print](http://www.ncbi.nlm.nih.gov/pubmed/25845891).
