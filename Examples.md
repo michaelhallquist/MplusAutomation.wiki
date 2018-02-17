@@ -4,3 +4,8 @@ This is a page with examples of using the `MplusAutomation` package.  If you kno
 * A presentation introducing MplusAutomation and another example using it for a Monte Carlo study [MplusAutomation: An R package for Enhancing Latent Variable Modeling using Mplus](http://www.statmodel.com/download/Hallquist.zip)
 
 * A presentation given at Modern Modeling Methods 2013 [Mplus Automation: Dynamic Models & Documents with R](http://elkhartgroup.com/r2mplus.php)
+
+## R packages
+
+* **tidyLPA** uses MPlusAutomation to dynamically create and run mixture models: [Rosenberg, J. M., Schmidt, J. A., Beymer, P. N., & Steingut, R. R. (2018). Interface to mclust to easily carry out Latent Profile Analysis [Statistical software for R](https://github.com/jrosen48/tidyLPA)
+
