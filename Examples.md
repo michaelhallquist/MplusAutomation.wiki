@@ -9,3 +9,7 @@ This is a page with examples of using the `MplusAutomation` package.  If you kno
 
 * **tidyLPA** uses MPlusAutomation to dynamically create and run mixture models: [Rosenberg, J. M., Schmidt, J. A., Beymer, P. N., & Steingut, R. R. (2018). Interface to mclust to easily carry out Latent Profile Analysis [Statistical software for R](https://github.com/jrosen48/tidyLPA)
 
+## Tutorials
+
+* [A series of MPlusAutomation tutorials made as course materials for Factor Analysis, Mixture modeling, and Structural Equation Modeling](https://garberadamc.github.io/project-site/) 
+
