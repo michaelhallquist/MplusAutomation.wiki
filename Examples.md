@@ -13,5 +13,5 @@ This is a page with examples of using the `MplusAutomation` package.  If you kno
 
 * Tidy MplusAutomation tutorials: [Course materials made for Factor Analysis, Mixture modeling, and Structural Equation Modeling classes](https://garberadamc.github.io/project-site/) 
 
-* Mixture Modeling [bookdown](https://mixture-modeling.netlify.app/)
+* Mixture Modeling using MplusAutomation [bookdown](https://mixture-modeling.netlify.app/)
 
